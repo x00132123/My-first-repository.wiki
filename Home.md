@@ -14,4 +14,3 @@
 
 4.Most defects are caused by imperfect or flawed processes.  Thus to prevent defects, the process must be altered.
 
-http://image.slidesharecdn.com/defectmgmtprocessslideshare-130430114528-phpapp02/95/it-quality-testing-and-the-defect-management-process-1-638.jpg?cb=1368048173
