@@ -1,4 +1,4 @@
-#Manage the software defect process
+![](http://image.slidesharecdn.com/defectmgmtprocessslideshare-130430114528-phpapp02/95/it-quality-testing-and-the-defect-management-process-1-638.jpg?cb=1368048173)#Manage the software defect process
 
 ##introduction
 
